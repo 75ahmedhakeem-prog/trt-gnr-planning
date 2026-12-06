@@ -27,11 +27,11 @@ authors:
     given-names: "A.M."
     affiliation: "Physics Department, Faculty of Science, Sohag University, Egypt"
 license: MIT
-version: "1.4.1"
+version: "1.4.2"
 repository-code: "https://github.com/75ahmedhakeem-prog/trt-gnr-planning"
 preferred-citation:
   type: article
-  title: "Gold nanorods as heaters, not dose enhancers: planning mild thermoradiotherapy within skin exposure limits"
+  title: "Gold nanorods as heaters, not dose enhancers: machine-learning-assisted planning of mild thermoradiotherapy within skin exposure limits"
   authors:
     - family-names: "Othman"
       given-names: "Manal A."

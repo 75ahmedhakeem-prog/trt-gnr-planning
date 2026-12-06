@@ -1,6 +1,6 @@
 # trt-gnr-planning
 
-Code and data for the manuscript **"Gold nanorods as heaters, not dose enhancers: planning mild thermoradiotherapy within skin exposure limits"** (M.A. Othman, A.A. Alshihri, A. Althbiti, W.Y. Alghamdi, S.A. Alshammari, K.H. Alnafisah, N.H. Alshammari, A.M. Abdel Hakeem).
+Code and data for the manuscript **"Gold nanorods as heaters, not dose enhancers: machine-learning-assisted planning of mild thermoradiotherapy within skin exposure limits"** (M.A. Othman, A.A. Alshihri, A. Althbiti, W.Y. Alghamdi, S.A. Alshammari, K.H. Alnafisah, N.H. Alshammari, A.M. Abdel Hakeem).
 
 The framework couples
 1. Gans optics of gold nanorods (`gans.py`, `goldconc.py`),
@@ -30,6 +30,7 @@ Python ≥ 3.10, `numpy`, `scipy`, `pandas`, `scikit-learn`, `matplotlib`, `pill
 | In vivo interval tests (Overgaard 1980; Folefac et al. 2025) | `bench_overgaard.py` | `data/bench_overgaard.json` |
 | Smooth-function surrogate baselines (polynomial, splines, RBF, GP) on the same splits | `ml_baselines.py` (run with `Poly2,Poly3,Poly4,Poly5,RBF`, `Spline`, `GP`); timings on one idle core: `time_all.py` | `data/ml_baselines_*.csv/json`, `data/time_all.json` |
 | Exhaustive exact design search and robust design (ANN vs exact) | `design_exact.py`, `robust_design.py` | `data/design_exact.json`, `data/robust_design.json` |
+| Thermal dose CEM43T90 from the full temperature histories (reference cases and ANN designs, Eqs. (16)–(17)) | `cem_t90.py` | `data/cem_t90.json` |
 | Superficial-site sensitivity (α/β, β ratio, 8 × 4 Gy schedule) | `site_sens.py` | `data/site_sens.json` |
 | Heterogeneous GNR distributions at equal total gold | `het_gnr.py`, `fig_het.py` | `data/het_gnr.json`, `figures/trt_het.png` |
 | Figures | `fig_*.py`, `fig_gsa.py`, `make_ga_trt.py` | `figures/*.png` |
