@@ -1,7 +1,7 @@
 {
   "title": "Code and data: coupled gold-nanorod heating and thermoradiobiology for mild thermoradiotherapy planning",
   "upload_type": "software",
-  "description": "Python code (Gans optics of gold nanorods, delta-P1 and Monte Carlo light transport, Pennes bioheat, extended linear-quadratic thermoradiobiology, gold dose enhancement, ANN, gradient-boosted and smooth-function surrogates, exhaustive and robust design, uncertainty analysis, superficial-site sensitivity and heterogeneous nanorod distributions) and the 288,000-sample design dataset for the article 'Gold nanorods as heaters, not dose enhancers: planning mild thermoradiotherapy within skin exposure limits'.",
+  "description": "Python code (Gans optics of gold nanorods, delta-P1 and Monte Carlo light transport, Pennes bioheat, extended linear-quadratic thermoradiobiology, gold dose enhancement, ANN, gradient-boosted and smooth-function surrogates, exhaustive and robust design, uncertainty analysis, superficial-site sensitivity, heterogeneous nanorod distributions and the thermal dose CEM43T90) and the 288,000-sample design dataset for the article 'Gold nanorods as heaters, not dose enhancers: machine-learning-assisted planning of mild thermoradiotherapy within skin exposure limits'.",
   "creators": [
     {
       "name": "Othman, Manal A.",
